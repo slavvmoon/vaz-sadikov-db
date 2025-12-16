@@ -1,1 +1,1 @@
-# vaz-sadikov-db
+# vaz-sadikov
